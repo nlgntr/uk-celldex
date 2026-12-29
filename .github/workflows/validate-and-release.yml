@@ -53,7 +53,43 @@ jobs:
           uvx "cellmapping-tools>=0.2.2" merge data/ --plmn 23430 --output dist/uk-23430-ee.cdx --allow-empty
 
       - name: Validate built release files
-        run: uvx "cellmapping-tools>=0.2.2" validate --uk-only dist/
+        run: uvx "cellmapping-tools>=0.2.5" validate --uk-only dist/
+
+      - name: Prepare GitHub Pages bundle
+        run: |
+          touch dist/.nojekyll
+          cat > dist/index.html <<'HTML'
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>uk-celldex — Direct CellDex (.cdx) Builds</title>
+            <style>
+              body { font-family: system-ui, -apple-system, sans-serif; max-width: 680px; margin: 2.5rem auto; padding: 0 1rem; line-height: 1.5; }
+              code { background: rgba(127,127,127,0.15); padding: 0.15rem 0.35rem; border-radius: 4px; }
+              li { margin: 0.4rem 0; }
+            </style>
+          </head>
+          <body>
+            <h1>uk-celldex</h1>
+            <p>Permanent, redirect-free <code>celldex 1</code> URLs for subscribing in <strong>btsearch</strong> (updated automatically from <code>main</code>):</p>
+            <ul>
+              <li><a href="uk-all.cdx">uk-all.cdx</a> — All UK networks merged</li>
+              <li><a href="uk-23410-o2.cdx">uk-23410-o2.cdx</a> — O₂ UK (<code>23410</code>)</li>
+              <li><a href="uk-23415-vodafone.cdx">uk-23415-vodafone.cdx</a> — Vodafone UK (<code>23415</code>)</li>
+              <li><a href="uk-23420-three.cdx">uk-23420-three.cdx</a> — Three UK (<code>23420</code>)</li>
+              <li><a href="uk-23430-ee.cdx">uk-23430-ee.cdx</a> — EE (<code>23430</code> / <code>23433</code>)</li>
+            </ul>
+            <p>Licensed under ODbL v1.0. Source &amp; contributing guide: <a href="https://github.com/nlgntr/uk-celldex">github.com/nlgntr/uk-celldex</a>.</p>
+          </body>
+          </html>
+          HTML
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
 
       - name: Upload workflow artifacts
         uses: actions/upload-artifact@v7
@@ -75,3 +111,23 @@ jobs:
             - `uk-23420-three.cdx`: Three UK (`23420`)
             - `uk-23430-ee.cdx`: EE (`23430` / `23433`)
           files: dist/*.cdx
+
+  deploy-pages:
+    name: Deploy merged files to GitHub Pages
+    needs: release
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

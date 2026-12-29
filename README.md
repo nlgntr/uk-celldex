@@ -2,21 +2,23 @@
 
 Community-maintained UK mobile cell dataset in [btsearch](https://github.com/btsearch/android) **CellDex (`celldex 1`)** format.
 
-> **Status:** Early bootstrap repository. It starts with a single neutral landmark seed (`SW1A` / Trafalgar Square) so contributors can add verified UK regions over time via Pull Request.
+> **Status:** Active community-maintained dataset. Every push to `main` strictly validates `data/` and publishes merged `.cdx` builds to both GitHub Pages (permanent subscription URLs) and the rolling **`latest`** GitHub Release.
 
-## Downloads
+## Downloads & `btsearch` Subscription URLs
 
-Every push to `main` validates all files under `data/` and publishes merged, deduplicated `.cdx` builds to the rolling **`latest`** GitHub Release:
+For **btsearch** online source subscriptions, use the permanent, redirect-free **GitHub Pages** URLs below:
 
-| File | Operator (PLMN) |
+| Operator (PLMN) | Permanent `btsearch` subscription URL |
 | --- | --- |
-| `uk-all.cdx` | All UK networks merged |
-| `uk-23410-o2.cdx` | O₂ UK (`23410`) |
-| `uk-23415-vodafone.cdx` | Vodafone UK (`23415`) |
-| `uk-23420-three.cdx` | Three UK (`23420`) |
-| `uk-23430-ee.cdx` | EE (`23430` / `23433`) |
+| All UK networks merged | `https://nlgntr.github.io/uk-celldex/uk-all.cdx` |
+| O₂ UK (`23410`) | `https://nlgntr.github.io/uk-celldex/uk-23410-o2.cdx` |
+| Vodafone UK (`23415`) | `https://nlgntr.github.io/uk-celldex/uk-23415-vodafone.cdx` |
+| Three UK (`23420`) | `https://nlgntr.github.io/uk-celldex/uk-23420-three.cdx` |
+| EE (`23430` / `23433`) | `https://nlgntr.github.io/uk-celldex/uk-23430-ee.cdx` |
 
-Download them from the **Releases → Latest** tab of this repository.
+> **Why not GitHub Release links in `btsearch`?** GitHub Release asset URLs (`releases/download/latest/...`) return an `HTTP 302` redirect to a short-lived signed `release-assets.githubusercontent.com` URL that expires and pins you to a single snapshot. GitHub Pages serves direct `HTTP 200` responses with `ETag` caching and always points to the latest build.
+
+Manual downloads are also published to the **Releases → Latest** tab of this repository.
 
 ## Repository Layout
 
@@ -26,7 +28,7 @@ Source files are split by operator PLMN and UK postcode area (1–2 letters) so 
 data/
   README.md
   23410/          # O₂ UK
-    SW.cdx        # Minimal neutral seed (Trafalgar Square)
+    *.cdx         # Split by UK postcode area
   23415/          # Vodafone UK
   23420/          # Three UK
   23430/          # EE (23430 and legacy 23433)
