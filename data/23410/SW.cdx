@@ -1,0 +1,4 @@
+celldex 1
+net 23410 gnb=22
+site 23410 51.50686 -0.126709 "Trafalgar Square"
+  lte 542131/110 ch=6400 band=20
