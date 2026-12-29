@@ -23,6 +23,7 @@ Every coordinate and cell record you submit must come from one or more of:
 Before submitting a PR:
 
 - Use neutral public labels only (street name, junction, landmark, or park).
+- Optional public site references in parentheses are encouraged when available — e.g. `"Trafalgar Square (CSR 004870)"` for O₂ (from SpatialBuzz) or `(VF ...)` / `(MBNL ...)` from public planning/VOA records. Plain `"<Street / Landmark>"` labels are completely fine for EE, Vodafone, and Three.
 - Avoid submitting a tiny cluster of cells covering only your immediate home street; group updates by UK postcode area (`data/<plmn>/<AREA>.cdx`, e.g. `data/23415/SW.cdx`).
 - Configure git with a pseudonymous name and your GitHub noreply email (`<id>+<username>@users.noreply.github.com`) if you want to stay pseudonymous.
 
@@ -37,10 +38,11 @@ Place files under `data/<plmn>/<POSTCODE_AREA>.cdx`:
 | `23420` | Three UK | `22` (confirm per vendor/site) |
 | `23430` / `23433` | EE | `22` (confirm per vendor/site) |
 
-UK commercial bands checked automatically by CI:
+UK checks enforced automatically by CI (`validate --strict-uk --uk-only`):
 
-- **LTE:** `1, 3, 7, 8, 20, 28, 32, 38, 40, 42, 43`
-- **NR (5G):** `1, 3, 7, 8, 20, 28, 38, 40, 77, 78`
+- **LTE bands:** `1, 3, 7, 8, 20, 28, 32, 38, 40, 42, 43`
+- **NR (5G) bands:** `1, 3, 7, 8, 20, 28, 38, 40, 77, 78`
+- **No LTE-anchor ECIs logged as 5G NR:** `nr <gnb>/<sec>` rows whose decoded NCI fits in 28 bits (`<= 2^28 - 1`) and whose `tac=` is a 16-bit LTE TAC (`<= 65535`) fail strict validation — drop them or log genuine 5G SA cells / anonymous `nr - ... nsa` entries instead.
 
 Each file must start with `celldex 1`, declare its `net <plmn> gnb=<bits>` header(s), and have zero skipped/malformed lines.
 
@@ -58,7 +60,7 @@ uvx "cellmapping-tools>=0.2.3" split my-export.cdx \
   --output-dir data/ --confirmed-only --uk-only
 
 # 3. Validate before opening a PR
-uvx "cellmapping-tools>=0.2.2" validate --strict-uk --uk-only data/
+uvx "cellmapping-tools>=0.2.5" validate --strict-uk --uk-only data/
 ```
 
 Pass `--by-plmn-only` for fully offline splitting by operator (`data/<plmn>/all.cdx`).
@@ -66,7 +68,7 @@ Pass `--by-plmn-only` for fully offline splitting by operator (`data/<plmn>/all.
 ## Validate Before Opening a PR
 
 ```bash
-uvx "cellmapping-tools>=0.2.2" validate --strict-uk --uk-only data/
+uvx "cellmapping-tools>=0.2.5" validate --strict-uk --uk-only data/
 ```
 
 For O₂ (`23410`) sites, you can refresh coordinates against SpatialBuzz before submitting:

@@ -24,7 +24,7 @@ jobs:
           enable-cache: true
 
       - name: Validate source files (strict UK checks)
-        run: uvx "cellmapping-tools>=0.2.2" validate --strict-uk --uk-only data/
+        run: uvx "cellmapping-tools>=0.2.5" validate --strict-uk --uk-only data/
 
   release:
     name: Build merged files and update latest release
