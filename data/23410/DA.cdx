@@ -108,7 +108,7 @@ site 23410 51.426156 0.103584 "The Tailor's Chalk (CSR 100095)"
   lte 539754/114 tac=14481 pci=1 ch=1228
 site 23410 51.426514 0.101198 "Barclays (CSR 100096)"
   lte 539989/114 tac=14481 pci=312 ch=1228
-site 23410 51.427089 0.101699 "Sidcup Telephone Exchange (CSR 000022)"
+site 23410 51.427089 0.101699 "Station Road (CSR 000022)"
   lte 541638/110 tac=14481 pci=85 ch=347
   lte 541638/112 tac=14481 pci=85 ch=3725
   lte 541638/114 tac=14481 pci=85 ch=1226

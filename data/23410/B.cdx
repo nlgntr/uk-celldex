@@ -60,7 +60,7 @@ site 23410 52.476003 -1.866406 "St. Andrew's (CSR 093066)"
   nr 12109/13703 tac=133809 pci=752 ch=651360 band=78
 site 23410 52.476607 -1.893995 "Birmingham Rag Market (CSR 102383)"
   nr 20671/13701 tac=133809 pci=180 ch=651360 band=78
-site 23410 52.476729 -1.900502 "Midland Telephone Exchange (CSR 023176)"
+site 23410 52.476729 -1.900502 "Hill Street (CSR 023176)"
   lte 548914/110 tac=33809 pci=160 ch=6400
   nr 20613/13701 tac=133809 pci=286 ch=651360 band=78
   nr 20613/13702 tac=133809 pci=287 ch=651360 band=78

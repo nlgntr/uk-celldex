@@ -25,11 +25,11 @@ site 23410 51.566548 -0.304385 "Strathcona Road (CSR 001541)"
   lte 525034/116 tac=5040 pci=58 ch=39250
 site 23410 51.577607 -0.324337 "Westminster University, Harrow Campus (CSR 005306)"
   nr 1270/13701 tac=105040 pci=722 ch=648768 band=78
-site 23410 51.584483 -0.313475 "Brent House (CSR 023598)"
+site 23410 51.584483 -0.313475 "Kenton Road (CSR 023598)"
   nr 600995/13703 tac=105040 pci=352 ch=648768 band=78
-site 23410 51.586351 -0.34294 "Harrow Telephone Exchange (CSR 000339)"
+site 23410 51.586351 -0.34294 "Harrow View (CSR 000339)"
   nr 10251/13702 tac=105040 pci=207 ch=648768 band=78
-site 23410 51.594327 -0.334709 "The Wealdstone Centre (CSR 005275)"
+site 23410 51.594327 -0.334709 "Canning Road (CSR 005275)"
   lte 500399/122 tac=5040 pci=208 ch=3725
   lte 500399/150 tac=5040 pci=16 ch=6400
   nr 5375/13702 tac=105040 pci=42 ch=648768 band=78
@@ -43,7 +43,7 @@ site 23410 51.603276 -0.357197 "Headstone Lane (CSR 005491)"
   lte 500811/120 tac=4368 pci=432 ch=6400
   lte 500812/126 tac=4368 pci=432 ch=39250
   lte 500812/137 tac=4368 pci=433 ch=39448
-site 23410 51.606025 -0.365344 "Harrow Saint Mary's Cricket Club (CSR 073119)"
+site 23410 51.606025 -0.365344 "Gildea Close (CSR 073119)"
   lte 520100/130 tac=4368 pci=80 ch=6400
   nr 8683/10701 tac=104368 pci=561 ch=152690 band=28
   nr 8683/13701 tac=104368 pci=561 ch=648768 band=78

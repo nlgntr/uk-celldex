@@ -1,6 +1,6 @@
 celldex 1
 net 23410 gnb=22
-site 23410 51.527018 -0.131014 "Euston Telephone Exchange (CSR 002442)"
+site 23410 51.527018 -0.131014 "Euston Road (CSR 002442)"
   nr 600785/13702 tac=114530 pci=301 ch=648768 band=78
   nr 600785/13703 tac=114530 pci=302 ch=648768 band=78
 site 23410 51.529254 -0.134786 "9 (CSR 002778)"
@@ -12,11 +12,11 @@ site 23410 51.530054 -0.22577 "Kensal Green Backpackers (CSR 018813)"
   lte 500467/132 tac=5024 pci=431 ch=3725
   nr 298/13702 tac=105024 pci=540 ch=648768 band=78
   nr 298/13703 tac=105024 pci=541 ch=648768 band=78
-site 23410 51.531187 -0.136452 "Stockbeck (CSR 080368)"
+site 23410 51.531187 -0.136452 "Barnby Street (CSR 080368)"
   lte 523608/145 tac=4288 pci=24 ch=347
   lte 523608/155 tac=4288 pci=25 ch=347
   lte 523609/135 tac=4288 pci=233 ch=347
-site 23410 51.531483 -0.237623 "Chandelier Building (CSR 038090)"
+site 23410 51.531483 -0.237623 "Scrubs Lane (CSR 038090)"
   lte 502689/112 tac=5024 pci=377 ch=3725
   nr 3885/13702 tac=105024 pci=581 ch=648768 band=78
   nr 3885/13703 tac=105024 pci=580 ch=648768 band=78
@@ -43,7 +43,7 @@ site 23410 51.537452 -0.141935 "Aldi (CSR 038270)"
   lte 600497/125 tac=4288 pci=332 ch=347
 site 23410 51.540071 -0.151201 "Princess Road (CSR 090822)"
   lte 536537/114 tac=4288 pci=245 ch=1228
-site 23410 51.54051 -0.187942 "Snowman House (CSR 000327)"
+site 23410 51.54051 -0.187942 "Abbey Road (CSR 000327)"
   lte 525029/110 tac=4288 pci=198 ch=6400
   lte 525029/120 tac=4288 pci=199 ch=6400
   lte 525029/122 tac=4288 pci=199 ch=3725
@@ -51,7 +51,7 @@ site 23410 51.54051 -0.187942 "Snowman House (CSR 000327)"
   lte 528366/116 tac=4288 pci=198 ch=39250
   lte 528366/117 tac=4288 pci=198 ch=39448
   nr 196/13702 tac=104288 pci=200 ch=648768 band=78
-site 23410 51.540894 -0.176159 "Langhorne Court (CSR 001846)"
+site 23410 51.540894 -0.176159 "Dorman Way (CSR 001846)"
   lte 500415/130 tac=4288 pci=155 ch=6400
   lte 500415/135 tac=4288 pci=155 ch=347
   nr 1236/13703 tac=104288 pci=295 ch=648768 band=78
@@ -66,5 +66,5 @@ site 23410 51.544887 -0.26031 "Gloucester Close (CSR 001879)"
   lte 505895/125 tac=5024 pci=142 ch=347
   lte 505896/127 tac=5024 pci=142 ch=39448
   nr 426/13702 tac=105024 pci=262 ch=648768 band=78
-site 23410 51.548724 -0.142226 "Monmouth House (CSR 087405)"
+site 23410 51.548724 -0.142226 "Raglan Street (CSR 087405)"
   nr 6305/13702 tac=104288 pci=148 ch=648768 band=78

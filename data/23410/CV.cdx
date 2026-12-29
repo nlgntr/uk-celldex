@@ -44,7 +44,7 @@ site 23410 52.37321 -1.219502 "Hillmorton Lane (CSR 076745)"
   nr  -          pci=239 ch=648768 band=78 nsa
   nr 13193/10703 tac=100160 pci=238 ch=152690 band=28
   nr 13193/13703 tac=100160 pci=238 ch=648768 band=78
-site 23410 52.374265 -1.259056 "Rugby Telephone Exchange (CSR 078561)"
+site 23410 52.374265 -1.259056 "James Street (CSR 078561)"
   lte 523306/135 tac=160 pci=63 ch=347
   lte 523307/117 tac=160 pci=64 ch=39448
   nr  -          pci=297 ch=152690 band=28 nsa
@@ -89,7 +89,7 @@ site 23410 52.390314 -1.458133 "St Jude's Crescent (CSR 037333)"
   lte 523384/115 tac=160 pci=345 ch=347
   lte 523384/135 tac=160 pci=347 ch=347
   nr  -          pci=357 ch=648768 band=78 nsa
-site 23410 52.390387 -1.444892 "Binley & Banqueting (CSR 043065)"
+site 23410 52.390387 -1.444892 "Grange Avenue (CSR 043065)"
   lte 503605/125 tac=160 pci=325 ch=347
   lte 503605/135 tac=160 pci=326 ch=347
   nr  -          pci=359 ch=648768 band=78 nsa
@@ -118,7 +118,7 @@ site 23410 52.394699 -1.58946 "Charter Avenue Industrial Estate (CSR 036628)"
   lte 501100/136 tac=160 pci=404 ch=39250
 site 23410 52.394848 -1.373326 "Tutbury Lane (CSR 071815)"
   lte 507894/120 tac=160 pci=366 ch=6400
-site 23410 52.398279 -1.569586 "Kite Packaging Ltd (CSR 010985)"
+site 23410 52.398279 -1.569586 "Torrington Avenue (CSR 010985)"
   nr 600713/10702 tac=100160 pci=582 ch=152690 band=28
   nr 600713/10703 tac=100160 pci=584 ch=152690 band=28
   nr 600713/10902 tac=100160 pci=582 ch=189850 band=8
@@ -130,10 +130,10 @@ site 23410 52.400382 -1.545491 "Canley Road (CSR 078638)"
   nr 5555/10703 tac=100160 pci=751 ch=152690 band=28
   nr 5555/13502 tac=100160 pci=750 ch=635424 band=78
   nr 5555/13503 tac=100160 pci=751 ch=635424 band=78
-site 23410 52.400437 -1.46405 "Binley Telephone Exchange (CSR 067569)"
+site 23410 52.400437 -1.46405 "Second Avenue (CSR 067569)"
   lte 506060/125 tac=160 pci=382 ch=347
   nr  -          pci=706 ch=648768 band=78 nsa
-site 23410 52.401931 -1.523295 "Earlsdon Telephone Exchange (CSR 081045)"
+site 23410 52.401931 -1.523295 "Winifred Avenue (CSR 081045)"
   lte 525567/120 tac=160 pci=170 ch=6400
   lte 525567/130 tac=160 pci=169 ch=6400
   nr  -          pci=658 ch=635424 band=78 nsa

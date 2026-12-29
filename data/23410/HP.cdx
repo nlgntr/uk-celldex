@@ -2,7 +2,7 @@ celldex 1
 net 23410 gnb=22
 site 23410 51.728473 -0.426163 "Hyde Lane (CSR 000366)"
   nr 602017/13703 tac=104368 pci=146 ch=648768 band=78
-site 23410 51.732054 -0.452119 "Gade Tower (CSR 005342)"
+site 23410 51.732054 -0.452119 "East Green (CSR 005342)"
   lte 521916/120 tac=512 pci=385 ch=6400
   lte 521916/122 tac=512 pci=385 ch=3725
   lte 521916/125 tac=512 pci=385 ch=347

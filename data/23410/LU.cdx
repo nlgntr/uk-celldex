@@ -5,7 +5,7 @@ site 23410 51.827879 -0.651389 "Marsworth Road (CSR 015073)"
   lte 510902/115 tac=1328 pci=30 ch=347
   lte 510902/120 tac=1328 pci=32 ch=6400
   lte 510902/122 tac=1328 pci=32 ch=3725
-site 23410 51.882635 -0.559395 "Dunstable Town Cricket Club (CSR 075423)"
+site 23410 51.882635 -0.559395 "Dunstable Road (CSR 075423)"
   lte 550738/125 tac=513 pci=11 ch=347
   lte 550738/126 tac=513 pci=11 ch=39250
   nr 25047/10702 tac=100513 pci=116 ch=152690 band=28
