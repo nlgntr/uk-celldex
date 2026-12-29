@@ -44,6 +44,25 @@ UK commercial bands checked automatically by CI:
 
 Each file must start with `celldex 1`, declare its `net <plmn> gnb=<bits>` header(s), and have zero skipped/malformed lines.
 
+## Splitting a Combined `btsearch` `.cdx` Export
+
+If you have a single combined multi-network `.cdx` export, use `cellmapping-tools split` to partition it cleanly into `data/<plmn>/<POSTCODE_AREA>.cdx` (it uses Postcodes.io bulk reverse geocoding and idempotently merges with existing files):
+
+```bash
+# 1. Preview what would be written (no files touched)
+uvx "cellmapping-tools>=0.2.3" split my-export.cdx \
+  --output-dir data/ --confirmed-only --uk-only --dry-run
+
+# 2. Write & merge into data/ (optionally exclude areas with --exclude-areas)
+uvx "cellmapping-tools>=0.2.3" split my-export.cdx \
+  --output-dir data/ --confirmed-only --uk-only
+
+# 3. Validate before opening a PR
+uvx "cellmapping-tools>=0.2.2" validate --strict-uk --uk-only data/
+```
+
+Pass `--by-plmn-only` for fully offline splitting by operator (`data/<plmn>/all.cdx`).
+
 ## Validate Before Opening a PR
 
 ```bash

@@ -4,3 +4,7 @@ build/
 *.bak
 *.tmp
 .venv/
+inbox/
+btsearch-*.cdx
+btsearch-*.ntm
+cell-logs/

@@ -40,6 +40,9 @@ Requires [`uv`](https://docs.astral.sh/uv/) (zero manual installation needed):
 # Validate every .cdx file recursively with strict UK band/coordinate/PLMN checks
 uvx "cellmapping-tools>=0.2.2" validate --strict-uk --uk-only data/
 
+# Split a combined multi-network btsearch .cdx export into data/<plmn>/<AREA>.cdx
+uvx "cellmapping-tools>=0.2.3" split my-export.cdx --output-dir data/ --confirmed-only --uk-only --dry-run
+
 # Build a merged uk-all.cdx locally
 uvx "cellmapping-tools>=0.2.2" merge data/ --output dist/uk-all.cdx
 ```
