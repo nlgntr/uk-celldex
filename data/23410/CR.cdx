@@ -1,6 +1,6 @@
 celldex 1
 net 23410 gnb=22
-site 23410 51.343207 -0.004979 "CSR 010126"
+site 23410 51.343207 -0.004979 "Vulcan Way (CSR 010126)"
   lte 538948/112 tac=14448 pci=303 ch=3725
-site 23410 51.369473 -0.048634 "CSR 001481"
+site 23410 51.369473 -0.048634 "Shirley High School Performing Arts College (CSR 001481)"
   nr 83/13702 tac=114480 pci=109 ch=648768 band=78

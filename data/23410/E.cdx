@@ -1,6 +1,6 @@
 celldex 1
 net 23410 gnb=22
-site 23410 51.513985 -0.0725 "CSR 020342"
+site 23410 51.513985 -0.0725 "Stellanor London East (CSR 020342)"
   lte 543849/156 tac=6016 pci=404 ch=39250
   lte 543852/127 tac=6016 pci=215 ch=39250
   lte 543853/140 tac=6016 pci=229 ch=6400
